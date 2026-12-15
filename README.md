@@ -16,7 +16,7 @@ See https://github.com/iRevive/otel4s-showcase demo.
 
 ## Versions
 
-- OpenTelemetry SDK: 1.68.0
+- OpenTelemetry SDK: 1.69.0
 - OpenTelemetry Java Agent: 2.34.0
 
 ## Getting started
@@ -34,8 +34,8 @@ lazy val service = project
     libraryDependencies ++= Seq(                                                     // <4>
       "org.typelevel"   %% "otel4s-oteljava"                           % "1.0.0",
       "org.typelevel"   %% "otel4s-oteljava-context-storage"           % "1.0.0",
-      "io.opentelemetry" % "opentelemetry-exporter-otlp"               % "1.68.0" % Runtime,
-      "io.opentelemetry" % "opentelemetry-sdk-extension-autoconfigure" % "1.68.0" % Runtime
+      "io.opentelemetry" % "opentelemetry-exporter-otlp"               % "1.69.0" % Runtime,
+      "io.opentelemetry" % "opentelemetry-sdk-extension-autoconfigure" % "1.69.0" % Runtime
     )
   )
 ```
@@ -115,7 +115,7 @@ $ ./gradlew smoke-tests:build
 ## New version release
 
 ```shell
-$ SDK_VERSION="1.68.0"
+$ SDK_VERSION="1.69.0"
 $ AGENT_VERSION="2.34.0"
 $ RELEASE_VERSION="2.34.0"
 $ ./scripts/update-sdk-version.sh $SDK_VERSION
